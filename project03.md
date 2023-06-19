@@ -19,13 +19,14 @@
 ### 기획서
 [부코_웹_PJT3-5_예약서비스](https://docs.google.com/presentation/d/1i2IC1yIH5ACFCvCH4EMVv_3Zw2oltRvHK94amyNEKbs/edit#slide=id.p3)
 
-### 데이터베이스 ERD
-[데이터베이스 ERD](https://docs.google.com/document/d/1S7_WCuwLT7JvGI1mJstQo-nofLrsgMq_tVO_VswMOrI/edit)
-
-API스펙
+### API스펙
 [API스펙](http://49.236.147.192:9090/swagger-ui.html)
 
 ## 예약서비스 1/4
+
+### 데이터베이스 ERD
+[데이터베이스 ERD](https://docs.google.com/document/d/1S7_WCuwLT7JvGI1mJstQo-nofLrsgMq_tVO_VswMOrI/edit)
+
 ### 웹프론트엔드 기술요구사항
 * DOMContentloaded 이후에 모든 자바스크립트 로직이 동작하게 합니다.
 * 상단영역의 애니메이션은 CSS3의 transition과 transform 속성을 활용해서 구현해야 합니다.
@@ -46,6 +47,10 @@ API스펙
 * 클라이언트에게 Web API를 제공하기 위해 RestController 를 작성합니다
 
 ## 예약서비스 2/4
+
+### 데이터베이스 ERD
+[데이터베이스 ERD](https://docs.google.com/document/d/1LyeIe6JSNMCgbZcHAhw5RHy3Wi0yxz-eTAnWROp4ttc/edit)
+
 ### 웹프론트엔드 기술요구사항
 * 전체 코드는 객체리터럴 패턴으로 구현해야 하고, 더불어 전역변수를 최소화해야 합니다.
 * 한 개 이상 객체리터럴을 사용할 수 있습니다.
@@ -67,6 +72,10 @@ API스펙
 * 클라이언트에게 Web API를 제공하기 위해 RestController 를 작성합니다.
 
 ## 예약서비스 3/4
+
+### 데이터베이스 ERD
+[데이터베이스 ERD](https://docs.google.com/document/d/1r2KOsWBggxW8sb4Xm2roQdVPpD4o58bDKYwgsjIBTqM/edit)
+
 ### 웹프론트엔드 기술요구사항
 * 자주 사용되는 함수를 객체형태로 묶어서 사용해야 합니다.
 * form에 입력된 값을 체크를 할 때는 값의 유효성(validation)을 체크해야 하며, 정규표현식을 써서 구현해야 합니다. (이메일 필드는 반드시 유효성 검증해야 합니다.)
@@ -78,6 +87,10 @@ API스펙
 * 메인화면의 경우 세션에 이메일 정보가 있을 경우 예매 확인 버튼 대신 이메일을 보여주고, 이메일을 클릭하면 해당 이메일로 예약된 예매 내역이 보입니다.
 
 ## 예약서비스 4/4
+
+### 데이터베이스 ERD
+[데이터베이스 ERD](https://docs.google.com/document/d/1cp6aPpVHpm3KbV0bXbgnob3xM7V9e0ndBwry7SyGajQ/edit)
+
 ### 웹프론트엔드 기술요구사항
 * 리뷰 쓰기의 별점 기능은 별도의 별점 컴포넌트로 개발(prototype 방식의 클래스로 작성(함수형태 안됨))
 * form입력 값은 유효성 검증을 정규표현식을 사용해서 체크해야 합니다.
