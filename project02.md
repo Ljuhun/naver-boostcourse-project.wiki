@@ -9,7 +9,7 @@
 [부코_웹_PJT2_TODO-LIST](https://docs.google.com/presentation/d/163ZmA14C4OGB85QnlXMOo9vO9KFN3YzXYbTYPW7wngs/edit#slide=id.p4)
 
 ### 데이터베이스 ERD
-!["C:\Users\USER\Downloads\tododao.png"](데이터베이스 ERD)
+![https://docs.google.com/document/d/1pBowlJCG-6yUOoEBRmLKVbIHh2k25qIWUhS4bv7SMSk/edit](데이터베이스 ERD)
 
 ### 웹프론트엔드 기술요구사항
 
